@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar">
+         <img src="logo.png" alt="Logo" class="navbar-img">
+        <ul class="navbar-menu">
+       
+            <li><a href="index.html">Home</a></li>
+             <li><a href="shop.html">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a id="phone"  href="#contact" >Contact Us</a></li>
+        </ul>
+    </nav>
+    <!-- main content -->
+    <main>
+        <!-- hero section -->
+         <section class="hero">
+           
+            <div class="hero-content">
+                 
+                <p>Welcome to</p>
+                <h1>nayla brand</h1>
+                <button id="discoverBtn" class="btn" onclick="scrollToShop()">DISCOVER THE PRODUCTS</button>
+            </div>
+        </section>
+         <section id="shop" class="formations">
+            <h2 class="formations-title">Discover Our <span class="formations-span">New Arrivals</span></h2>
+            <div  class="cards-container">
+                <div  class="card">
+                    <img src="polka.png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3>POLKA DRESS</h3>
+                    <h4>19,99 €</h4>
+                    <button>show more</button>
+                </div>
+                <div  class="card">
+                    <img src="dress.png" alt="Card Image" class="card-img">  
+                    <p>DRESS</p>
+                    <h3> OLIVIA DRESS</h3>
+                    <h4>24,99 €</h4>
+                    <button>show more</button>
+                    <!-- Add the star icons here !!!!!! -->
+                    <div>
+                        <i src="star.svg" alt="Star Icon" class="star-icon"></i>
+                        <i src="star.svg" alt="Star Icon" class="star-icon"></i>
+                        <i src="star.svg" alt="Star Icon" class="star-icon"></i>
+                        <i src="star.svg" alt="Star Icon" class="star-icon"></i>
+                        <i src="star.svg" alt="Star Icon" class="star-icon"></i>
+                    </div>
+                    
+                </div>
+                <div class="card">
+                    <img src="Look Shein.png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3>ALEXANDRA DRESS</h3>
+                    <h4>29,99 €</h4>
+                    <button>show more</button>
+                </div>
+                <div class="card">
+                    <img src="leena.png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3> SIMONE DRESS</h3>
+                    <h4>34,99 €</h4>
+                    <button>show more</button>
+
+                </div>
+                <div class="card">
+                    <img src="Vestidoo .png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3> ELENA DRESS</h3>
+                    <h4>39,99 €</h4>
+                    <button>show more</button>
+                </div>
+                <div class="card">
+                    <img src="Vestido.png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3>  MARIE DRESS</h3>
+                    <h4>44,99 €</h4>
+                    <button>show more</button>
+
+                </div>
+                <div class="card">
+                    <img src="Vestido (1).png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3>HÉLÈNE DRESS</h3>
+                    <h4>49,99 €</h4>
+                    <button>show more</button>
+                </div>
+                <div class="card">
+                    <img src="look.png" alt="Card Image" class="card-img">
+                    <p>DRESS</p>
+                    <h3>NATHALIE DRESS</h3>
+                    <h4>54,99 €</h4>
+                    <button>show more</button>
+                </div>
+            </div>
+        </section>
+         <input class="email" id="email" type="email" placeholder=" Email "><br><br>
+    </main>
+    <!-- footer -->
+    <footer>
+        <div class="footer-left">
+            <img src="logo.png" alt="Logo" >
+            <p>© 2026 NAYLA Powered by shpify.</p>
+
+        </div>
+        <div  class="footer-right">
+            <h3>you can pay with</h3>
+            <div class="social-icons">
+                <a href="#"><img src="paypal.svg" alt="paypal"></a>
+                <a href="#"><img src="visa.svg" alt="visa card"></a>
+                <a href="#"><img src="mastercard.svg" alt="mastercard"></a>
+            </div>
+        </div>
+        <div  class="footer-contact" id="contact">
+            <h3>CONTACT US</h3>
+            <img class="phone" src="phone.svg" alt="phone icon">
+            <p>+212 6 35 78 90 12</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
